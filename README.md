@@ -37,10 +37,7 @@ This project applies **machine learning models** to analyze customer data and pr
 3. **Model Building**
    - Logistic Regression
    - Decision Tree
-   - Random Forest
-   - Gradient Boosting (XGBoost/LightGBM)
-   - Support Vector Machine (SVM)
-
+   
 4. **Evaluation Metrics**
    - Accuracy
    - Precision, Recall, F1-score
@@ -49,16 +46,6 @@ This project applies **machine learning models** to analyze customer data and pr
 ---
 
 ## 📈 Results
-- Logistic Regression: ~81% accuracy  
-- Random Forest: ~78% accuracy  
-- Decision Tree: ~72% accuracy  
-- Gradient Boosting: Often achieves the best balance between recall and accuracy.  
+- Logistic Regression: ~82% accuracy  
+- Random Forest: ~%79 accuracy  
 
-*(Replace with your actual results after training models.)*
-
----
-
-## 🚀 How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/customer-churn-analysis.git
